@@ -1,0 +1,9 @@
+
+initials.db
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+info.log
