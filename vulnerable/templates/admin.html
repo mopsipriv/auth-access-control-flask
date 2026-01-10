@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Admin Dashboard</h1>
+<ul>
+{% for user in users %}
+    <li>
+        <strong>ID:</strong> {{ user["id"] }} |
+        <strong>Username:</strong> {{ user["username"] }} |
+        <strong>Password:</strong> {{ user["password"] }} |
+        <strong>Role:</strong> {{ user["role"] }}
+    </li>
+{% endfor %}
+</ul>
+
+</body>
+</html>
